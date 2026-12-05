@@ -692,7 +692,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
   header{padding:8px 12px;border-radius:17px}
   .mark{width:34px;height:34px;font-size:18px;border-radius:10px}
   .titles h1{font-size:13.5px}
-  .titles p{display:none}
+  /* .titles p{display:none} */
   .cs-badge{font-size:10.5px;padding:5px 9px}
 
   .seg-btn{padding:6px 9px;font-size:11.5px}
