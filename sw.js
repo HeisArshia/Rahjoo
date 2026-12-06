@@ -6,36 +6,25 @@
    - Photos, icons, local libraries, map tiles, CDN libraries: CACHE-FIRST (fast, works offline).
    Bump CACHE_VERSION only if you want to force-delete all old caches. */
 
-const CACHE_VERSION = 'azad-map-v3';
+const CACHE_VERSION = 'azad-map-v4';
 const STATIC_CACHE = `static-${CACHE_VERSION}`;
 const TILE_CACHE = `tiles-${CACHE_VERSION}`;
 const CDN_CACHE = `cdn-${CACHE_VERSION}`;
 
 // must exist, otherwise install fails
 const CORE_ASSETS = [
-  './',
-  './index.html',
-  './style.css',
-  './app.js',
-  './data.js',
-  './bounds.js',
+  './', './index.html', './css/style.css',
+  './js/app.js', './js/data.js', './js/bounds.js',
   './manifest.webmanifest',
-  './lib/leaflet.css',
-  './lib/leaflet.js',
-  './lib/leaflet-rotate.js',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+  './lib/leaflet.css', './lib/leaflet.js', './lib/leaflet-rotate.js',
+  './icons/icon-192.png', './icons/icon-512.png'
 ];
 
 // cached if present, silently skipped if missing
 const OPTIONAL_ASSETS = [
-  './map3d-style.js',
-  './routing.js',
-  './university_buildings.geojson',
-  './3d-overrides.json',
-  './lib/maplibre-gl.js',
-  './lib/maplibre-gl.css',
-  './lib/turf.min.js'
+  './js/map3d-style.js', './js/routing.js',
+  './data/university_buildings.geojson', './data/3d-overrides.json',
+  './lib/maplibre-gl.js', './lib/maplibre-gl.css', './lib/turf.min.js'
 ];
 
 const NETWORK_FIRST = [
@@ -52,7 +41,7 @@ const NETWORK_FIRST = [
 
 async function getPhotoUrlsFromData() {
   try {
-    const res = await fetch('./data.js', { cache: 'no-store' });
+    const res = await fetch('./js/data.js', { cache: 'no-store' });
     if (!res.ok) return [];
     const text = await res.text();
     const match = text.match(/const\s+DATA\s*=\s*(\[[\s\S]*?\]);/);

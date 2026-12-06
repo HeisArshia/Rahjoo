@@ -1,0 +1,31 @@
+/* Paste this into https://overpass-turbo.eu  ->  Run  ->  Export  ->  GeoJSON  ->  download.
+   Rename the file to university_buildings.geojson and replace the old one.
+   The box is the campus (from bounds.js) plus a margin. Enlarge it if you add something outside. */
+
+[out:json][timeout:90];
+(
+  // the campus boundary itself
+  relation(8524069);
+
+  // buildings (including 3D "building parts") and campus facilities
+  nwr["building"](30.2335,57.0715,30.2490,57.0855);
+  nwr["building:part"](30.2335,57.0715,30.2490,57.0855);
+  nwr["amenity"~"^(college|library|place_of_worship|restaurant|parking|university)$"](30.2335,57.0715,30.2490,57.0855);
+
+  // green areas, water, sports
+  nwr["leisure"~"^(park|garden|pitch|track|nature_reserve)$"](30.2335,57.0715,30.2490,57.0855);
+  nwr["landuse"~"^(grass|forest|meadow|recreation_ground|basin|reservoir|education)$"](30.2335,57.0715,30.2490,57.0855);
+  nwr["natural"~"^(wood|scrub|grassland|water|tree_row)$"](30.2335,57.0715,30.2490,57.0855);
+  way["waterway"](30.2335,57.0715,30.2490,57.0855);
+
+  // single trees (exact positions)
+  node["natural"="tree"](30.2335,57.0715,30.2490,57.0855);
+
+  // roads, paths, pedestrian areas
+  way["highway"](30.2335,57.0715,30.2490,57.0855);
+  relation["highway"="pedestrian"](30.2335,57.0715,30.2490,57.0855);
+
+  // fences, walls, hedges
+  way["barrier"~"^(fence|wall|hedge|retaining_wall)$"](30.2335,57.0715,30.2490,57.0855);
+);
+out geom;

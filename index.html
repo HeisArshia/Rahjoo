@@ -8,13 +8,13 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/style.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <!-- MapLibre GL JS for 3D Maps -->
-<link href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" rel="stylesheet" />
-<script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Turf.js/6.5.0/turf.min.js"></script>
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<script src="lib/maplibre-gl.js"></script>
+<script src="lib/turf.min.js"></script>
 </head>
 <body>
 <div class="app">
@@ -76,9 +76,11 @@
           </div>
         </div>
       </div>
-      <button type="button" id="toggleNavToolsBtn" class="nav-tools-toggle" aria-expanded="false" aria-label="نمایش یا بستن ابزارهای نقشه" title="ابزارهای نقشه">
-        <span class="nt-arrow">▾</span>
-      </button>
+<button type="button" id="toggleNavToolsBtn" class="nav-tools-toggle" aria-expanded="false" aria-label="نمایش یا بستن ابزارهای نقشه">
+  <span class="nt-icon" aria-hidden="true">🧭</span>
+  <span class="nt-label">ابزارها و حالت ۳ بعدی</span>
+  <span class="nt-arrow" aria-hidden="true">▾</span>
+</button>
       
     </div>
 
@@ -193,10 +195,11 @@
 
 
 
-<script src="data.js"></script>
-<script src="bounds.js"></script>
-<script src="app.js"></script>
-<script src="map3d-style.js"></script>
+<script src="js/data.js"></script>
+<script src="js/bounds.js"></script>
+<script src="js/app.js"></script>
+<script src="js/map3d-style.js"></script>
+<script src="js/routing.js"></script>   <!-- optional, see note below -->
 
 
 

@@ -1,0 +1,27 @@
+{
+  "_help": "Optional manual fixes for the 3D map. Keys starting with _ are ignored. Delete any section you don't need. Coordinates are [lat, lng] like in data.js.",
+  "config": {
+    "maxWallHeight": 18,
+    "treeSpacing": 9,
+    "avenueSpacing": 18,
+    "windows": true,
+    "fence": true
+  },
+  "hide": [],
+  "buildings": {
+    "way/480800171": {
+      "roofShape": "dome",
+      "roofColor": "#2fa39a"
+    },
+    "way/1589191306": {
+      "height": 14.5,
+      "roofColor": "#d96a2b"
+    }
+  },
+  "extraTrees": [],
+  "extraGreen": [],
+  "routing": {
+    "block": [],
+    "extra": []
+  }
+}

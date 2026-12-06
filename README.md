@@ -7,7 +7,7 @@
 ### نقشه دانشگاه آزاد کرمان | رهجو
 
 **An interactive 2D + 3D campus map with walking routes, offline support and QR-code room finding.**
-	Built in Persian (RTL) for students, guests and new arrivals of Islamic Azad University, Kerman Branch.
+Built in Persian (RTL) for students, guests and new arrivals of Islamic Azad University, Kerman Branch.
 	
 [![Live Demo](https://img.shields.io/badge/Live_Demo-open_the_map-f59e0b?style=for-the-badge)](https://heisarshia.github.io/Rahjoo/)
 ![PWA](https://img.shields.io/badge/PWA-offline_ready-0b353d?style=for-the-badge)
@@ -20,8 +20,8 @@
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 <!-- Add a screenshot or GIF here -->
-<img src="icons/screen-mobile.png" alt="Campus map preview" width="85%">
-<img src="icons/screen-wide.png" alt="Campus map preview" width="85%">
+<img src="docs/screen-mobile.png" alt="Campus map preview" width="85%">
+<img src="docs/screen-wide.png" alt="Campus map preview" width="85%">
 <!-- <img src="docs/hero.png" alt="Campus map preview" width="85%"> -->
 
 </div>
@@ -54,8 +54,8 @@ Finding a lecture hall, the self-service restaurant, or the right administrative
 There is **no build step and no dependencies to install**. It is plain HTML, CSS and JavaScript.
 
 ```bash
-git clone https://github.com/HeisArshia/Rahjoo.git
-cd Rahjoo
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
+cd YOUR-REPO
 
 # any static server works
 python -m http.server 8080
